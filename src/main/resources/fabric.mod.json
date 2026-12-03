@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "seedxray",
+  "version": "${version}",
+  "name": "SeedXray",
+  "description": "Seed-based ore wireframes.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.seedxray.SeedXrayClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
